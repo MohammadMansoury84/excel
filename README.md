@@ -11,9 +11,6 @@ A custom Excel-like desktop application developed using Java, JavaFX,
 MVC architecture, and self-implemented data structures.
 </p>
 
-<p align="center">
-<img src="screenshots/banner.png" width="850">
-</p>
 
 <hr>
 
