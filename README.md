@@ -1,168 +1,121 @@
-<h1 align="center">
-📊 JavaFX Excel Application
-</h1>
-
-<h3 align="center">
-A Desktop Spreadsheet Application Built with Java and JavaFX
-</h3>
-
-<p align="center">
-A custom Excel-like desktop application developed using Java, JavaFX, MVC architecture,
-and self-implemented data structures.
-</p>
-
-<p align="center">
-<img src="screenshots/banner.png" width="850">
-</p>
-
----
-
-## 📌 Overview
-
-Excel Application is a desktop spreadsheet program developed with Java and JavaFX.
-
-The project aims to demonstrate object-oriented programming concepts, GUI development,
-MVC architecture, and fundamental data structure implementation by creating a functional
-spreadsheet environment.
-
-Users can create and edit cells, manage spreadsheet data, and perform calculations
-through an interactive graphical interface.
-
----
-
 ## ✨ Features
 
-### 🧮 Spreadsheet Management
+### 📊 Spreadsheet Management
 
-- Create and edit spreadsheet cells
-- Support different cell types
-- Store and manage cell values
-- Dynamic grid-based interface
-- Spreadsheet-style user experience
+The application provides a spreadsheet-like environment where users can
+create, edit, and manage tabular data through an interactive interface.
 
-### 🔢 Formula Evaluation
+Features include:
 
-- Evaluate mathematical expressions
-- Process formulas entered into cells
-- Handle calculation logic separately from the user interface
+- Create and manage spreadsheet grids
+- Edit individual cells directly from the interface
+- Organize information in rows and columns
+- Support dynamic cell updates
+- Display spreadsheet data using a JavaFX-based grid interface
+- Manage multiple cell values efficiently
+- Provide an Excel-like user experience
 
-### 📂 Custom Data Structures
 
-This project implements several data structures manually:
+### 📝 Cell Management System
 
-- Custom Linked List
-- Custom Stack
-- Custom Queue
+Each spreadsheet cell is represented as an independent object with its own
+properties and behavior.
 
-These structures are used for managing internal application data.
+Supported capabilities:
 
-### 🎨 JavaFX User Interface
+- Store different types of data inside cells
+- Manage cell values and states
+- Handle empty and filled cells separately
+- Provide structured representation of spreadsheet data
+- Support future extension for additional cell types and features
 
-- Interactive desktop GUI
-- FXML-based layouts
-- MVC architecture separation
-- Controller-based event handling
 
----
+### 🧮 Formula Calculation Engine
 
-## 🏗️ Architecture
+The application includes a formula processing system that allows users
+to perform calculations directly inside spreadsheet cells.
 
-The application follows the MVC (Model-View-Controller) design pattern.
+Capabilities:
 
-```
-Model
- ├── Cell
- ├── CellType
- ├── Grid
- ├── LinkedList
- ├── Stack
- └── Queue
+- Parse mathematical expressions
+- Evaluate formulas automatically
+- Perform arithmetic operations
+- Process user-entered formulas
+- Separate calculation logic from the graphical interface
+- Provide a foundation for implementing advanced spreadsheet functions
 
-View
- ├── FXML layouts
- └── JavaFX UI components
 
-Controller
- ├── GridController
- └── FormulaEvaluator
-```
+### 🔢 Custom Data Structure Implementation
 
----
+Instead of relying only on Java built-in collections, this project implements
+fundamental data structures manually to manage internal application operations.
 
-## 🛠️ Technologies Used
+Implemented structures:
 
-| Technology | Purpose |
-|---|---|
-| Java | Main programming language |
-| JavaFX | Desktop graphical interface |
-| FXML | UI design |
-| Maven | Dependency management and build system |
-| MVC | Software architecture pattern |
+- **Custom Linked List** for dynamic data storage
+- **Custom Stack** for expression processing and formula evaluation
+- **Custom Queue** for managing ordered operations
 
----
+These implementations demonstrate understanding of:
 
-## 📁 Project Structure
+- Data structure fundamentals
+- Memory management concepts
+- Algorithmic thinking
+- Efficient data organization
 
-```
-excel/
-│
-├── src/main/java/
-│   └── org/example/excel/
-│
-│       ├── Controller/
-│       │   ├── FormulaEvaluator.java
-│       │   └── GridController.java
-│       │
-│       ├── Model/
-│       │   ├── Cell.java
-│       │   ├── CellType.java
-│       │   ├── Grid.java
-│       │   ├── LinkedList.java
-│       │   ├── Queue.java
-│       │   └── Stack.java
-│       │
-│       ├── View/
-│       │   ├── GridPageController.java
-│       │   └── mainPageController.java
-│       │
-│       └── HelloApplication.java
-│
-└── src/main/resources/
-    └── FXML files
-```
 
----
+### 🎨 Interactive JavaFX User Interface
 
-## ▶️ Running the Project
+The application provides a desktop graphical interface developed using JavaFX.
 
-### Requirements
+UI features:
 
-- Java JDK 17 or newer
-- Maven
-- JavaFX SDK
+- Spreadsheet-style layout
+- Interactive cell selection
+- Cell editing through GUI components
+- Event-driven user interactions
+- FXML-based interface design
+- Separation between UI components and application logic
+- Clean and responsive desktop experience
 
-### Run with Maven
 
-```bash
-mvn clean javafx:run
-```
+### 🏗️ MVC Architecture
 
----
+The project follows the Model-View-Controller (MVC) design pattern to maintain
+a clean and scalable software structure.
 
-## 🎯 Learning Objectives
+Benefits:
 
-This project demonstrates:
+- Separation of data models from user interface components
+- Improved code readability and maintainability
+- Easier debugging and testing
+- Better scalability for adding new features
 
-- Object-Oriented Programming (OOP)
-- Encapsulation and abstraction
-- MVC architecture
-- GUI application development
-- Custom implementation of data structures
-- Event-driven programming
-- Software organization principles
 
----
+### ⚡ Event-Driven Operations
 
-## 👨‍💻 Author
+The application uses JavaFX event mechanisms to handle user interactions.
 
-Developed as a Java programming and software engineering project.
+Supported operations:
+
+- Cell editing events
+- Button actions
+- User input processing
+- Real-time interface updates
+- Interaction between UI components and application logic
+
+
+### 🔧 Extensible Design
+
+The application architecture is designed to support future improvements and
+additional spreadsheet capabilities.
+
+Possible future extensions:
+
+- Advanced spreadsheet formulas
+- File import/export functionality
+- Multiple worksheets support
+- Cell formatting options
+- Data visualization
+- Additional mathematical functions
+- Improved spreadsheet management features
