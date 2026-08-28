@@ -106,27 +106,97 @@ only using Java built-in collections.
 </ul>
 
 
-<h3>🏗️ MVC Architecture</h3>
+<h2>🏗️ Architecture</h2>
 
 <p>
-The application follows the Model-View-Controller design pattern.
+The application follows the MVC (Model-View-Controller) design pattern
+to provide a clean separation between data, user interface, and application logic.
 </p>
 
-<ul>
-<li>Separate data models from UI components</li>
-<li>Improve code organization and maintainability</li>
-<li>Provide a scalable project structure</li>
-</ul>
+<pre>
+Model
+ ├── Cell
+ ├── CellType
+ ├── Grid
+ ├── LinkedList
+ ├── Stack
+ └── Queue
+
+View
+ ├── FXML layouts
+ └── JavaFX UI components
+
+Controller
+ ├── GridController
+ └── FormulaEvaluator
+</pre>
 
 
-<h3>⚡ Event-Driven Operations</h3>
+<h2>🛠️ Technologies Used</h2>
 
-<ul>
-<li>Handle cell editing events</li>
-<li>Process user input</li>
-<li>Update interface dynamically</li>
-<li>Manage interaction between components</li>
-</ul>
+<table>
+<tr>
+<th>Technology</th>
+<th>Purpose</th>
+</tr>
+
+<tr>
+<td>Java</td>
+<td>Main programming language</td>
+</tr>
+
+<tr>
+<td>JavaFX</td>
+<td>Desktop graphical interface development</td>
+</tr>
+
+<tr>
+<td>FXML</td>
+<td>User interface layout design</td>
+</tr>
+
+<tr>
+<td>Maven</td>
+<td>Dependency management and build system</td>
+</tr>
+
+<tr>
+<td>MVC</td>
+<td>Software architecture pattern</td>
+</tr>
+
+</table>
+
+
+<h2>📁 Project Structure</h2>
+
+<pre>
+excel/
+│
+├── src/main/java/
+│   └── org/example/excel/
+│
+│       ├── Controller/
+│       │   ├── FormulaEvaluator.java
+│       │   └── GridController.java
+│       │
+│       ├── Model/
+│       │   ├── Cell.java
+│       │   ├── CellType.java
+│       │   ├── Grid.java
+│       │   ├── LinkedList.java
+│       │   ├── Queue.java
+│       │   └── Stack.java
+│       │
+│       ├── View/
+│       │   ├── GridPageController.java
+│       │   └── mainPageController.java
+│       │
+│       └── HelloApplication.java
+│
+└── src/main/resources/
+    └── FXML files
+</pre>
 
 
 <h3>🔧 Extensible Design</h3>
